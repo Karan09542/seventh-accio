@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.png">
+    <title>Crypto World</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><input id="search" type="search" placeholder="Search By Name or Symbol"></li>
+                <li><button class="btn" data-sorted="false" data-name="market_cap">Sort By Mkt Cap</button></li>
+                <li><button class="btn" data-sorted="false" data-name="market_cap_change_percentage_24h">Sort By Percentage</button></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <table>
+            <tr data-id="bitcoin">
+                <td>
+                    <div>
+                        <img src="https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400" alt="bitcoin">
+                        <span>Bitcoin</span>
+                    </div>
+                </td>
+                <td>BTC</td>
+                <td>109437</td>
+                <td>21917870408</td>
+            </tr>
+        </table>
+    </main>
+    <script src="index.js"></script>
+</body>
+</html>

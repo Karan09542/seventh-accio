@@ -1,0 +1,146 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    background-color: #1a1a1c;
+    font-family: sans-serif;
+}
+
+header {
+    padding : 3em;
+    position: sticky;
+    top: 0;
+}
+
+nav > ul {
+    display: flex;
+    align-items: center;
+    gap: 1.5em;
+    
+}
+nav > ul > li {
+    list-style: none;
+}
+
+nav > ul > li > * {
+    color: white;
+    font-size: 0.97em;
+}
+
+nav > ul li:first-child {
+    flex:1;
+    width: 100%;
+}
+
+#search {
+    border: white solid 1px;
+    background-color: transparent;
+    padding: 1.1em;
+    outline: none;
+    width: 100%;
+}
+.btn {
+    border: white solid 1px;
+    background-color: transparent;
+    padding: 1.1em 1.7em;
+    outline: none;
+    cursor: pointer;
+    user-select: none;
+    transition: all 0.1s ease-in-out;
+}
+.btn:active {
+    scale: 0.97;
+}
+
+
+main {
+   margin: 0 1em;
+   overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 3em auto;
+}
+
+@media (max-width: 680px){
+    #search {
+        padding: 0.7em;
+    }
+    .btn {
+        padding: 0.7em 1em;
+    }
+}
+@media (max-width: 580px){
+    header {
+        padding:2em 1em;
+    }
+    table {
+        margin: 0 auto;
+    }
+    main {
+        margin: 0;
+    }
+    nav > ul {
+        flex-direction: column;
+        gap: 0.5em;
+    }
+    nav > ul > li {
+       min-width: 100%;
+    }
+    .btn {
+        min-width: 100%;
+    }
+}
+
+tr {
+    color: white;
+    border-bottom: 1px solid white;
+    transition: all 0.3s ease-in-out;
+    animation: commingAnimation 0.3s ease-in-out;
+}
+
+@keyframes commingAnimation {
+    from {
+        opacity: 0;
+        transform: translateY(-1em);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    
+}
+
+tr > td {
+    padding: 1em 20px;
+}
+tr > td:first-child > div {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    text-transform: capitalize;
+}
+tr > td:nth-child(2) {
+    text-transform: uppercase;
+}
+tr > td > div >  img {
+    width: 3em;
+    height: 3em;
+    margin-right: 0.5em;
+    margin-left: 0.5em;
+    border-radius: 50%;
+}
+
+
+
+.red {
+    color: red;
+}
+.green {
+    color: green;
+}
+.active {
+    background-color: rgb(30, 149, 30);
+}
